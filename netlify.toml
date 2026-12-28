@@ -1,0 +1,13 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Plain static site: a single self-contained HTML file with no dependencies,
+# so there is no build command. The repository root is published as it is.
+[build]
+  publish = "."
+
+# The page is not named index.html, so without this rule "/" returns a 404.
+# Update "to" if the file is renamed (for example to index-v30.html).
+[[redirects]]
+  from = "/"
+  to = "/index-v29.html"
+  status = 200
